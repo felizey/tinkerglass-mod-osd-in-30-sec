@@ -1,11 +1,11 @@
-# OSD in live view before loss
+# OSD in Camera View Before Loss
 
-Standalone TinkerGlass mod for DJI Goggles 3 (zv902), firmware `01.00.1600` (build 38460). It adds the goggles’ OSD to the 30-second rolling video used by Find My Drone.
+Standalone TinkerGlass mod for DJI Goggles 3 (zv902), firmware `01.00.1600` (build 38460). It adds the goggles’ OSD to the 30-second Camera View Before Loss clip.
 
 ## Setup
 
 1. Install the mod ZIP from [Releases](https://github.com/felizey/tinkerglass-mod-osd-in-30-sec/releases) through TinkerGlass.
-2. On the goggles, open **More → tinkerglass → Mods → OSD in live view before loss** and set **OSD in background video** to **ON**.
+2. On the goggles, open **More → tinkerglass → Mods → OSD in Camera View Before Loss** and turn on the **OSD in Camera View Before Loss** switch.
 3. In **Settings → Camera → Advanced Camera Settings**, turn on **Camera View Recording** before starting the live view session. Keep it enabled during the session.
 
 Open **Settings → Safety → Camera View Before Loss** to play the saved clip.
