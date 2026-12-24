@@ -4,7 +4,7 @@
   "sdk": "^1.0.0",
   "id": "osd_live_view_before_loss",
   "name": "OSD in Camera View Before Loss",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "summary": "Includes the goggles’ OSD in the 30-second Camera View Before Loss clip.",
   "description": "Records the goggles’ composited view at 1920 × 1080 in the 30-second rolling background video. Enable Camera View Recording in the DJI settings before background recording starts.",
   "license": "AGPL-3.0-or-later",
